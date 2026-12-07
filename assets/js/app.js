@@ -11,7 +11,8 @@
 
   const ICONS = {
     arrowRight: `<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-    arrowUpRight: `<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    arrowUpRight: `<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    arrowUpRight20: `<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 14.5L14.5 5.5M14.5 5.5H7.25M14.5 5.5V12.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
     arrowUp: `<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12.5V3.5M4.5 7L8 3.5 11.5 7" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
     chevronLeft: `<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8 10 12.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
     chevronRight: `<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
@@ -21,12 +22,20 @@
     mouse: `<svg class="hero-mouse-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="6" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
     burger: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
     close: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-    linkedin: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/></svg>`,
-    x: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`,
-    dribbble: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.56 3.69c4.37 5.24 6.13 9.75 7.42 16.57M20.84 10.67c-5.4-.57-10.37.82-15.48 6.46M3.48 9.35c5.72.24 10.76-.86 14.23-4.64"/></svg>`,
+    badgeMark: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h12v5.5h-6L6 4zm0 5.5h6l6 5.5H6V9.5zm0 5.5h6V20l-6-5z" fill="currentColor"/></svg>`,
+    linkedin: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.94 8.5V18M6.94 5.5v.01M11.2 18v-5.2c0-1.65 1.1-2.8 2.65-2.8 1.5 0 2.45 1.05 2.45 2.8V18M11.2 10.2V18" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    x: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 4.5l15 15M19.5 4.5l-15 15" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>`,
+    dribbble: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.75"/><path d="M8.5 4.8c3.6 4.4 5.4 8.4 6.6 14.3M4.4 10.4c4.8.2 9.2-.7 12.6-4.1M5.6 16.9c3.4-3.7 7.6-5.2 14-4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`,
     behance: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.84 10.89c1.24-.52 1.88-1.45 1.88-2.76 0-2.16-1.64-3.13-4.13-3.13H2v13h4.96c2.77 0 4.44-1.31 4.44-3.79 0-1.6-.77-2.8-2.56-3.32ZM4.63 7.1h1.7c1.05 0 1.77.38 1.77 1.32 0 .97-.68 1.4-1.7 1.4H4.63V7.1Zm1.92 8.75H4.63v-3.1h1.96c1.23 0 2.04.47 2.04 1.59 0 1.15-.82 1.51-2.08 1.51ZM19.9 7.2h-4.6V5.6h4.6v1.6Zm-2.25 1.15c-2.78 0-4.65 2.05-4.65 4.92 0 3.04 1.85 4.88 4.74 4.88 2.13 0 3.74-1.01 4.3-2.96h-2.3c-.29.74-1.04 1.12-1.93 1.12-1.35 0-2.23-.77-2.36-2.34h6.78c.17-3.44-1.57-5.62-4.58-5.62Zm-2.2 3.85c.14-1.26.94-2.02 2.18-2.02 1.21 0 1.98.73 2.12 2.02h-4.3Z"/></svg>`,
     github: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg>`,
   };
+
+  const WH_LOGOS = [
+    { cls: "wh-logo--stonks", svg: `<svg viewBox="0 0 24 24" fill="none"><path d="M5 16.5L9.5 12L12.75 15.25L18.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.5 8.5H18.5V12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>` },
+    { cls: "wh-logo--flowerzzz", svg: `<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7.5" r="2.6" stroke="currentColor" stroke-width="1.75"/><circle cx="12" cy="16.5" r="2.6" stroke="currentColor" stroke-width="1.75"/><circle cx="7.5" cy="12" r="2.6" stroke="currentColor" stroke-width="1.75"/><circle cx="16.5" cy="12" r="2.6" stroke="currentColor" stroke-width="1.75"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>` },
+    { cls: "wh-logo--lumina", svg: `<svg viewBox="0 0 24 24" fill="none"><path d="M12 4.5L14.2 9.8L19.5 12L14.2 14.2L12 19.5L9.8 14.2L4.5 12L9.8 9.8L12 4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>` },
+    { cls: "wh-logo--kora", svg: `<svg viewBox="0 0 24 24" fill="none"><rect x="5" y="5" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="5" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="5" y="13" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="1.8"/></svg>` },
+  ];
 
   function renderHeader(activePage) {
     const mount = document.getElementById("site-header-mount");
@@ -38,7 +47,7 @@
           <div class="nav-links">
             <a class="nav-link ${activePage === "home" ? "is-active" : ""}" href="./index.html">Trang chủ</a>
             <a class="nav-link ${activePage === "projects" || activePage === "project" ? "is-active" : ""}" href="./projects.html">Dự án</a>
-            <a class="nav-link" href="./index.html#about">Giới thiệu</a>
+            <a class="nav-link" href="./index.html#services">Giới thiệu</a>
             <a class="nav-cta" href="./contact.html">Liên hệ</a>
           </div>
           <button class="nav-burger" type="button" aria-label="Mở menu" aria-expanded="false">
@@ -47,7 +56,7 @@
           <div class="nav-mobile-menu" role="menu">
             <a class="mob-link" href="./index.html">Trang chủ</a>
             <a class="mob-link" href="./projects.html">Dự án</a>
-            <a class="mob-link" href="./index.html#about">Giới thiệu</a>
+            <a class="mob-link" href="./index.html#services">Giới thiệu</a>
             <a class="nav-cta" href="./contact.html">Liên hệ</a>
           </div>
         </nav>
@@ -70,27 +79,47 @@
     );
   }
 
+  function mpCardHTML(p) {
+    return `
+      <a class="mp-card" href="./project.html?slug=${encodeURIComponent(p.slug)}">
+        <div class="mp-thumb">
+          <img src="${esc(p.cover)}" alt="${esc(p.title)}" loading="lazy">
+          ${p.metricBadge ? `<span class="mp-metric">${esc(p.metricBadge)}</span>` : ""}
+        </div>
+        <div class="mp-body">
+          <div class="mp-meta">
+            <span class="mp-brand">${esc(p.client)} · ${esc(p.category)}</span>
+            <span class="mp-year">${esc(p.year)}</span>
+          </div>
+          <h3 class="mp-title">${esc(p.title)}</h3>
+          <p class="mp-desc">${esc(p.summary)}</p>
+          <span class="mp-cta"><span>Xem case study</span>${ICONS.arrowUpRight}</span>
+        </div>
+      </a>
+    `;
+  }
+
   function renderProfileContact() {
     const mount = document.getElementById("profile-contact-mount");
     if (!mount) return;
     const c = DATA.contact;
     mount.innerHTML = `
-      <section class="profile-cta-band" id="profile-contact" data-reveal>
-        <div class="container">
+      <section class="profile-cta-band" id="profile-contact">
+        <div class="profile-cta-wrap">
           <div class="profile-cta-card">
             <div class="profile-cta-content">
               <div class="profile-cta-top">
                 <h2>${esc(DATA.site.brandName)}</h2>
                 <p class="profile-cta-sub">${esc(c.tagline)}</p>
-                <span class="profile-cta-badge">${esc(c.badge)}</span>
+                <span class="profile-cta-badge">${ICONS.badgeMark}${esc(c.badge)}</span>
               </div>
               <div class="profile-cta-bottom">
                 <div class="profile-cta-contacts">
-                  <a class="profile-cta-link" href="mailto:${esc(c.email)}">
+                  <a class="profile-cta-email" href="mailto:${esc(c.email)}">
                     ${ICONS.mail}
                     <span>${esc(c.email)}</span>
                   </a>
-                  <a class="profile-cta-link" href="${esc(c.phoneHref)}">
+                  <a class="profile-cta-email" href="${esc(c.phoneHref)}">
                     ${ICONS.phone}
                     <span>${esc(c.phoneDisplay)}</span>
                   </a>
@@ -100,7 +129,7 @@
                     <span>Trò chuyện với mình</span>
                     ${ICONS.arrowRight}
                   </a>
-                  <div class="profile-cta-socials">
+                  <div class="profile-cta-socials" aria-label="Mạng xã hội">
                     ${c.socials
                       .map(
                         (s) =>
@@ -126,78 +155,56 @@
     const c = DATA.contact;
     mount.innerHTML = `
       <footer class="site-footer">
-        <div class="container">
-          <div class="footer-grid">
-            <div>
-              <span class="status-pill">
-                <span class="status-dot"></span>
-                <span>${esc(DATA.site.statusText)}</span>
-              </span>
-              <div>
-                <a class="footer-email" href="mailto:${esc(c.email)}">
+        <div class="site-footer-inner">
+          <div class="site-footer-open">
+            <div class="site-footer-grid">
+              <div class="site-footer-cta">
+                <span class="site-footer-pill">${esc(DATA.site.statusText)}</span>
+                <a class="site-footer-mail" href="mailto:${esc(c.email)}">
                   <span>${esc(c.email)}</span>
-                  ${ICONS.arrowUpRight}
+                  ${ICONS.arrowUpRight20}
                 </a>
+                <p class="site-footer-note">${esc(c.footerBlurb)}</p>
               </div>
-              <p class="footer-blurb">${esc(c.footerBlurb)}</p>
+              <div class="site-footer-cols">
+                <div class="site-footer-col">
+                  <h4>Khám phá</h4>
+                  <ul>
+                    <li><a href="./index.html#services">Lịch sử làm việc</a></li>
+                    <li><a href="./index.html#skills">Kỹ năng</a></li>
+                    <li><a href="./projects.html">Dự án</a></li>
+                    <li><a href="./index.html#how-its-works-1">Dự án cá nhân</a></li>
+                    <li><a href="./index.html#certificates">Chứng chỉ</a></li>
+                  </ul>
+                </div>
+                <div class="site-footer-col">
+                  <h4>Kết nối</h4>
+                  <ul>
+                    <li><a href="./contact.html">Trang liên hệ</a></li>
+                    ${c.socials
+                      .map((s) => `<li><a href="${esc(s.href)}">${esc(s.label)}</a></li>`)
+                      .join("")}
+                  </ul>
+                </div>
+              </div>
             </div>
-            <div>
-              <div class="footer-col-title">Khám phá</div>
-              <ul class="footer-links">
-                <li><a href="./index.html#about">Lịch sử làm việc</a></li>
-                <li><a href="./index.html#skills">Kỹ năng</a></li>
-                <li><a href="./projects.html">Dự án</a></li>
-                <li><a href="./index.html#personal-projects">Dự án cá nhân</a></li>
-                <li><a href="./index.html#certificates">Chứng chỉ</a></li>
-              </ul>
+            <div class="site-footer-wordmark" aria-hidden="true">${esc(DATA.site.wordmark)}</div>
+            <div class="site-footer-bar">
+              <span>${esc(DATA.site.copyright)}</span>
+              <a class="site-footer-up" href="#top" id="back-to-top-btn">
+                <span>Lên đầu trang</span>
+                ${ICONS.arrowUp}
+              </a>
             </div>
-            <div>
-              <div class="footer-col-title">Kết nối</div>
-              <ul class="footer-links">
-                <li><a href="./contact.html">Trang liên hệ</a></li>
-                ${c.socials
-                  .map((s) => `<li><a href="${esc(s.href)}">${esc(s.label)}</a></li>`)
-                  .join("")}
-              </ul>
-            </div>
-          </div>
-          <div class="footer-wordmark" aria-hidden="true">${esc(DATA.site.wordmark)}</div>
-          <div class="footer-bottom">
-            <span>${esc(DATA.site.copyright)}</span>
-            <button class="back-to-top" type="button" id="back-to-top-btn">
-              <span>Lên đầu trang</span>
-              ${ICONS.arrowUp}
-            </button>
           </div>
         </div>
       </footer>
     `;
 
-    document.getElementById("back-to-top-btn")?.addEventListener("click", () => {
+    document.getElementById("back-to-top-btn")?.addEventListener("click", (e) => {
+      e.preventDefault();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
-  }
-
-  function projectCardHTML(p) {
-    return `
-      <a class="project-card" href="./project.html?slug=${encodeURIComponent(p.slug)}" data-reveal>
-        <div class="project-thumb">
-          <img src="${esc(p.cover)}" alt="${esc(p.title)}" loading="lazy">
-        </div>
-        <div class="project-body">
-          <div class="project-meta">
-            <span class="project-cat">${esc(p.category)}</span>
-            <span>${esc(p.year)}</span>
-          </div>
-          <div class="project-title-row">
-            <h3>${esc(p.title)}</h3>
-            <span class="project-arrow" aria-hidden="true">${ICONS.arrowUpRight}</span>
-          </div>
-          <p class="project-summary">${esc(p.summary)}</p>
-          <div class="project-highlight">${esc(p.highlight)}</div>
-        </div>
-      </a>
-    `;
   }
 
   function renderHome() {
@@ -211,9 +218,11 @@
     const main = document.getElementById("home-main");
     if (!main) return;
 
+    let whIdx = 0;
+
     main.innerHTML = `
       <!-- HERO -->
-      <section class="hero-section">
+      <section class="hero-section" id="top">
         <div class="container">
           <div class="hero-grid">
             <div class="hero-card-left">
@@ -267,87 +276,96 @@
         </div>
       </section>
 
-      <!-- ABOUT & WORK HISTORY -->
-      <section class="about-section" id="about">
+      <!-- ABOUT & WORK HISTORY (EXACT 2-COL STICKY + .work-history) -->
+      <section class="about-band" id="services">
         <div class="container">
-          <div class="about-top" data-reveal>
-            <h2 class="section-title">${esc(ab.heading)}</h2>
-            <p class="section-lead">${esc(ab.bio)}</p>
-            <a class="btn-outline" href="${esc(ab.ctaHref)}">${esc(ab.ctaLabel)} ${ICONS.arrowRight}</a>
-          </div>
+          <div class="about-split">
+            <div class="about-sticky">
+              <span class="about-tag">Giới thiệu</span>
+              <h2>${esc(ab.heading)}</h2>
+              <p>${esc(ab.bio)}</p>
+              <a class="btn-primary" href="${esc(ab.ctaHref)}">
+                <span>${esc(ab.ctaLabel)}</span>
+                <span class="btn-icon">${ICONS.arrowRight}</span>
+              </a>
+            </div>
 
-          <div class="timeline-head" data-reveal>
-            <h3>Lịch sử làm việc</h3>
-            <span class="timeline-summary">${esc(ab.timelineSummary)}</span>
-          </div>
-
-          <div class="timeline-groups">
-            ${ab.history
-              .map(
-                (group) => `
-              <div class="timeline-year-group" data-reveal>
-                <div class="timeline-year-label">
-                  <span class="timeline-year-num">${esc(group.year)}</span>
-                  <span class="timeline-year-count">${esc(group.countLabel)}</span>
-                </div>
-                <div class="timeline-cards">
-                  ${group.items
-                    .map(
-                      (item) => `
-                    <article class="timeline-card">
-                      <h4>${esc(item.company)}</h4>
-                      <div>
-                        <div class="timeline-subhead">Phạm vi công việc</div>
-                        <ul class="timeline-list">
-                          ${item.scope.map((s) => `<li>${esc(s)}</li>`).join("")}
-                        </ul>
-                      </div>
-                      <div class="timeline-result">
-                        <div class="timeline-subhead">Kết quả</div>
-                        <strong>${esc(item.resultMetric)}</strong>
-                        <span class="res-label">${esc(item.resultLabel)}</span> — ${esc(item.resultDetail)}
-                      </div>
-                    </article>
-                  `
-                    )
-                    .join("")}
-                </div>
+            <section class="work-history">
+              <div class="wh-top">
+                <h3>Lịch sử làm việc</h3>
+                <span class="wh-span">${esc(ab.timelineSummary)}</span>
               </div>
-            `
-              )
-              .join("")}
+              ${ab.history
+                .map(
+                  (group) => `
+                <div class="wh-group">
+                  <div class="wh-year">
+                    <time datetime="${esc(group.year)}">${esc(group.year)}</time>
+                    <span>${esc(group.countLabel)}</span>
+                  </div>
+                  <ol>
+                    ${group.items
+                      .map((item) => {
+                        const logo = WH_LOGOS[whIdx++ % WH_LOGOS.length];
+                        return `
+                        <li>
+                          <article>
+                            <header>
+                              <div class="wh-brand">
+                                <span class="wh-logo ${logo.cls}" aria-hidden="true">${logo.svg}</span>
+                                <div class="wh-title"><h4>${esc(item.company)}</h4></div>
+                              </div>
+                            </header>
+                            <div class="wh-scope">
+                              <h5 class="wh-label">Phạm vi công việc</h5>
+                              <ul>
+                                ${item.scope.map((s) => `<li>${esc(s)}</li>`).join("")}
+                              </ul>
+                            </div>
+                            <div class="wh-result">
+                              <h5 class="wh-label">Kết quả</h5>
+                              <p><mark class="wh-hl">${esc(item.resultMetric)}</mark> <b>${esc(item.resultLabel)}</b> — ${esc(item.resultDetail)}</p>
+                            </div>
+                          </article>
+                        </li>`;
+                      })
+                      .join("")}
+                  </ol>
+                </div>
+              `
+                )
+                .join("")}
+            </section>
           </div>
         </div>
       </section>
 
-      <!-- SKILLS -->
-      <section class="skills-section" id="skills">
-        <div class="container">
-          <div class="skills-head" data-reveal>
-            <h2 class="section-title">${esc(sk.heading)}</h2>
-            <p class="section-lead">${esc(sk.lead)}</p>
+      <!-- SKILLS (EXACT .skills-band / .ski-grid) -->
+      <section class="skills-band" id="skills">
+        <div class="skills-section">
+          <div class="ski-head">
+            <h2>${esc(sk.heading)}</h2>
+            <p class="ski-lead">${esc(sk.lead)}</p>
           </div>
-          <div class="skills-filters" role="tablist" aria-label="Lọc kỹ năng">
+          <div class="ski-filters" role="group" aria-label="Lọc kỹ năng">
             ${sk.categories
               .map(
                 (cat, idx) =>
-                  `<button class="skill-filter-btn ${idx === 0 ? "is-active" : ""}" type="button" data-skill-filter="${esc(cat.id)}">${esc(cat.label)}</button>`
+                  `<button type="button" class="ski-filter ${idx === 0 ? "is-active" : ""}" aria-pressed="${idx === 0 ? "true" : "false"}" data-ski-filter="${esc(cat.id)}">${esc(cat.label)}</button>`
               )
               .join("")}
           </div>
-          <div class="skills-grid">
+          <div class="ski-grid">
             ${sk.items
               .map(
-                (item) => `
-              <div class="skill-card" data-skill-cat="${esc(item.category)}" data-reveal>
-                <div class="skill-logo">
+                (item, idx) => `
+              <article class="ski-tile is-in" data-ski-cat="${esc(item.category)}" style="--d:${idx * 45}ms;--glow:${esc(item.glow || "rgba(47,143,155,.16)")}">
+                <div class="ski-icon" style="background:${esc(item.iconBg || "#f5f5f3")};" aria-hidden="true">
                   <img src="${esc(item.logo)}" alt="${esc(item.name)}" loading="lazy">
                 </div>
-                <div>
-                  <div class="skill-name">${esc(item.name)}</div>
-                  <div class="skill-desc">${esc(item.desc)}</div>
-                </div>
-              </div>
+                <h3 class="ski-name">${esc(item.name)}</h3>
+                <p class="ski-sub">${esc(item.desc)}</p>
+              </article>
             `
               )
               .join("")}
@@ -355,46 +373,53 @@
         </div>
       </section>
 
-      <!-- FEATURED PROJECTS -->
-      <section class="projects-section" id="projects">
-        <div class="container">
-          <div class="section-bar" data-reveal>
-            <h2 class="section-title">Các dự án tiêu biểu</h2>
-            <a class="btn-outline" href="./projects.html">Xem tất cả dự án ${ICONS.arrowRight}</a>
+      <!-- FEATURED PROJECTS (EXACT .my-projects-wrap) -->
+      <section class="band-center" id="projects">
+        <div class="my-projects-wrap">
+          <div class="mp-header">
+            <div class="mp-head-left">
+              <h2>Các dự án tiêu biểu</h2>
+            </div>
+            <a class="mp-all-btn" href="./projects.html">
+              <span>Xem tất cả dự án</span>
+              ${ICONS.arrowUpRight}
+            </a>
           </div>
-          <div class="projects-grid">
-            ${featured.map(projectCardHTML).join("")}
+          <div class="mp-grid">
+            ${featured.map(mpCardHTML).join("")}
           </div>
         </div>
       </section>
 
-      <!-- PERSONAL PROJECTS -->
-      <section class="personal-section" id="personal-projects">
-        <div class="container">
-          <div class="pp-head" data-reveal>
-            <h2 class="section-title">${esc(pp.heading)}</h2>
-            <p>${esc(pp.lead)}</p>
+      <!-- PERSONAL PROJECTS (EXACT .personal-projects) -->
+      <section class="band-center" id="how-its-works-1">
+        <div class="personal-projects">
+          <div class="pp5-head">
+            <div class="pp5-head-left">
+              <h2>${esc(pp.heading)}</h2>
+            </div>
+            <p class="pp5-lead">${esc(pp.lead)}</p>
           </div>
-          <div class="pp-gallery" data-reveal>
+          <div class="pp5-gallery">
             ${pp.items
               .map(
                 (item, idx) => `
-              <article class="pp-panel ${idx === 0 ? "is-active" : ""}" data-pp-idx="${idx}" tabindex="0" aria-expanded="${idx === 0 ? "true" : "false"}">
-                <img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy">
-                <div class="pp-scrim"></div>
-                <div class="pp-collapsed" aria-hidden="true">
-                  <span class="pp-num-pill">${esc(item.num)}</span>
-                  <span class="pp-vertical-title">${esc(item.title)}</span>
+              <article class="pp5-panel ${idx === 0 ? "is-active" : ""}" data-pp5-idx="${idx}" aria-expanded="${idx === 0 ? "true" : "false"}" tabindex="0">
+                <img class="pp5-img" src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy">
+                <div class="pp5-scrim" aria-hidden="true"></div>
+                <div class="pp5-collapsed" aria-hidden="true">
+                  <span class="pp5-c-num">${esc(item.num)}</span>
+                  <span class="pp5-c-title">${esc(item.title)}</span>
                 </div>
-                <div class="pp-expanded">
-                  <div class="pp-top-row">
-                    <span class="pp-status">${esc(item.num)} · ${esc(item.status)}</span>
-                    <a class="pp-open-link" href="${esc(item.href)}" aria-label="Xem ${esc(item.title)}">${ICONS.arrowUpRight}</a>
+                <div class="pp5-inner">
+                  <div class="pp5-top">
+                    <span class="pp5-pill">${esc(item.num)} · ${esc(item.status)}</span>
+                    <a class="pp5-open-link" href="${esc(item.href)}" aria-label="Xem dự án ${esc(item.title)}">${ICONS.arrowUpRight}</a>
                   </div>
-                  <div class="pp-bottom">
+                  <div class="pp5-bottom">
                     <h3>${esc(item.title)}</h3>
                     <p>${esc(item.desc)}</p>
-                    <div class="pp-tags">
+                    <div class="pp5-tags">
                       ${item.tags.map((t) => `<span>${esc(t)}</span>`).join("")}
                     </div>
                   </div>
@@ -407,46 +432,51 @@
         </div>
       </section>
 
-      <!-- CERTIFICATES -->
-      <section class="certs-section" id="certificates">
-        <div class="container">
-          <div class="section-bar" data-reveal>
-            <h2 class="section-title">${esc(ct.heading)}</h2>
-            <div class="certs-controls">
-              <span class="certs-count">${String(ct.items.length).padStart(2, "0")} chứng chỉ</span>
-              <button class="circle-nav-btn" type="button" id="cert-prev" aria-label="Chứng chỉ trước">${ICONS.chevronLeft}</button>
-              <button class="circle-nav-btn" type="button" id="cert-next" aria-label="Chứng chỉ tiếp theo">${ICONS.chevronRight}</button>
+      <!-- CERTIFICATES (EXACT .certificates-section) -->
+      <section class="band-center" id="certificates">
+        <section class="certificates-section">
+          <div class="ct3-header">
+            <div class="ct3-head-left">
+              <h2>${esc(ct.heading)}</h2>
+            </div>
+            <div class="ct3-controls">
+              <span class="ct3-count">${String(ct.items.length).padStart(2, "0")} chứng chỉ</span>
+              <button type="button" class="ct3-nav-btn" data-ct3-dir="prev" aria-label="Cuộn sang trái">${ICONS.chevronLeft}</button>
+              <button type="button" class="ct3-nav-btn" data-ct3-dir="next" aria-label="Cuộn sang phải">${ICONS.chevronRight}</button>
             </div>
           </div>
-          <div class="certs-track" id="certs-track">
+          <div class="ct3-track">
             ${ct.items
               .map(
                 (c, idx) => `
-              <article class="cert-card">
-                <div>
-                  <div class="cert-top">
-                    <div class="cert-logo"><img src="${esc(c.logo)}" alt="${esc(c.issuer)}" loading="lazy"></div>
-                    <span class="cert-year">${esc(c.year)}</span>
+              <article class="ct3-diploma">
+                <span class="ct3-bar" style="background:${esc(c.bar || "linear-gradient(90deg,#2f8f9b,#b9e4e8)")}" aria-hidden="true"></span>
+                <div class="ct3-frame">
+                  <div class="ct3-top">
+                    <span class="ct3-logo" style="background:#ffffff;color:#181817" aria-hidden="true">
+                      <img src="${esc(c.logo)}" alt="${esc(c.issuer)}" style="width:24px;height:24px;object-fit:contain">
+                    </span>
+                    <span class="ct3-seal">${esc(c.year)}</span>
                   </div>
-                  <div style="margin-top:16px">
-                    <div class="cert-issuer">Chứng nhận · ${esc(c.issuer)}</div>
-                    <h3>${esc(c.title)}</h3>
-                    <p>${esc(c.desc)}</p>
+                  <div class="ct3-body">
+                    <p class="ct3-kicker">Chứng nhận · ${esc(c.issuer)}</p>
+                    <h3 class="ct3-title">${esc(c.title)}</h3>
+                    <p class="ct3-desc">${esc(c.desc)}</p>
                   </div>
-                </div>
-                <div class="cert-foot">
-                  <span class="cert-code">Mã: ${esc(c.code)}</span>
-                  <button class="cert-view-btn" type="button" data-cert-open="${idx}">
-                    <span>Xem chứng chỉ</span>
-                    ${ICONS.arrowUpRight}
-                  </button>
+                  <div class="ct3-foot">
+                    <span class="ct3-code">Mã: ${esc(c.code)}</span>
+                    <button type="button" class="cert-view-btn ct3-btn" data-cert-idx="${idx}">
+                      <span>Xem chứng chỉ</span>
+                      ${ICONS.arrowUpRight}
+                    </button>
+                  </div>
                 </div>
               </article>
             `
               )
               .join("")}
           </div>
-        </div>
+        </section>
       </section>
 
       <!-- CERTIFICATE MODAL -->
@@ -474,19 +504,24 @@
     `;
 
     // Skills filter interaction
-    main.querySelectorAll("[data-skill-filter]").forEach((btn) => {
+    main.querySelectorAll("[data-ski-filter]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const cat = btn.getAttribute("data-skill-filter");
-        main.querySelectorAll("[data-skill-filter]").forEach((b) => b.classList.toggle("is-active", b === btn));
-        main.querySelectorAll("[data-skill-cat]").forEach((card) => {
-          const match = cat === "all" || card.getAttribute("data-skill-cat") === cat;
-          card.classList.toggle("is-hidden", !match);
+        const cat = btn.getAttribute("data-ski-filter");
+        main.querySelectorAll("[data-ski-filter]").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        main.querySelectorAll("[data-ski-cat]").forEach((tile) => {
+          const match = cat === "all" || tile.getAttribute("data-ski-cat") === cat;
+          tile.classList.toggle("is-dim", !match);
+          tile.style.display = match ? "" : "none";
         });
       });
     });
 
     // Personal Projects expanding gallery interaction
-    const panels = main.querySelectorAll(".pp-panel");
+    const panels = main.querySelectorAll(".pp5-panel");
     const activatePanel = (idx) => {
       panels.forEach((p, i) => {
         const on = i === idx;
@@ -496,7 +531,7 @@
     };
     panels.forEach((panel, idx) => {
       panel.addEventListener("click", (e) => {
-        if (e.target.closest(".pp-open-link")) return;
+        if (e.target.closest(".pp5-open-link")) return;
         activatePanel(idx);
       });
       panel.addEventListener("pointerenter", (e) => {
@@ -511,20 +546,20 @@
     });
 
     // Certificates carousel buttons
-    const track = document.getElementById("certs-track");
-    document.getElementById("cert-prev")?.addEventListener("click", () => {
+    const track = main.querySelector(".ct3-track");
+    main.querySelector('[data-ct3-dir="prev"]')?.addEventListener("click", () => {
       track?.scrollBy({ left: -380, behavior: "smooth" });
     });
-    document.getElementById("cert-next")?.addEventListener("click", () => {
+    main.querySelector('[data-ct3-dir="next"]')?.addEventListener("click", () => {
       track?.scrollBy({ left: 380, behavior: "smooth" });
     });
 
     // Certificate modal
     const modal = document.getElementById("cert-modal");
     const closeModal = () => modal?.classList.remove("is-open");
-    main.querySelectorAll("[data-cert-open]").forEach((btn) => {
+    main.querySelectorAll("[data-cert-idx]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const item = ct.items[Number(btn.getAttribute("data-cert-open"))];
+        const item = ct.items[Number(btn.getAttribute("data-cert-idx"))];
         if (!item) return;
         document.getElementById("cert-modal-logo").innerHTML = `<img src="${esc(item.logo)}" alt="${esc(item.issuer)}">`;
         document.getElementById("cert-modal-issuer").textContent = `Chứng nhận · ${item.issuer}`;
@@ -552,16 +587,17 @@
     if (!main) return;
     main.innerHTML = `
       <main class="page-main">
-        <div class="container">
-          <a class="back-link" href="./index.html">← Quay lại trang chủ</a>
-          <div class="section-bar">
-            <div>
-              <h1 class="case-hero-title">Các dự án tiêu biểu</h1>
-              <p class="section-lead">Tổng hợp các chiến dịch Digital Marketing, SEO, Performance Ads và tăng trưởng đa kênh.</p>
+        <div class="band-center" style="padding-top:12px">
+          <div class="my-projects-wrap">
+            <a class="back-link" href="./index.html">← Quay lại trang chủ</a>
+            <div class="mp-header">
+              <div class="mp-head-left">
+                <h2>Các dự án tiêu biểu</h2>
+              </div>
             </div>
-          </div>
-          <div class="projects-grid">
-            ${DATA.projects.map(projectCardHTML).join("")}
+            <div class="mp-grid">
+              ${DATA.projects.map(mpCardHTML).join("")}
+            </div>
           </div>
         </div>
       </main>
@@ -651,15 +687,20 @@
             </div>
           </section>
 
-          <section>
-            <div class="section-bar">
-              <h2 class="section-title" style="font-size:28px">Dự án khác</h2>
-              <a class="btn-outline" href="./projects.html">Xem tất cả ${ICONS.arrowRight}</a>
+          <div class="my-projects-wrap" style="padding:0">
+            <div class="mp-header">
+              <div class="mp-head-left">
+                <h2 style="font-size:28px">Dự án khác</h2>
+              </div>
+              <a class="mp-all-btn" href="./projects.html">
+                <span>Xem tất cả</span>
+                ${ICONS.arrowUpRight}
+              </a>
             </div>
-            <div class="projects-grid">
-              ${others.map(projectCardHTML).join("")}
+            <div class="mp-grid">
+              ${others.map(mpCardHTML).join("")}
             </div>
-          </section>
+          </div>
         </div>
       </main>
     `;
@@ -755,26 +796,6 @@
     `;
   }
 
-  function initReveal() {
-    const els = document.querySelectorAll("[data-reveal]");
-    if (!("IntersectionObserver" in window)) {
-      els.forEach((el) => el.classList.add("is-visible"));
-      return;
-    }
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
-    );
-    els.forEach((el) => io.observe(el));
-  }
-
   // Boot
   const page = document.body.getAttribute("data-page") || "home";
   if (page === "home") {
@@ -802,5 +823,4 @@
     document.title = `404 — Không tìm thấy trang · ${DATA.site.brandName}`;
     render404Page();
   }
-  initReveal();
 })();
